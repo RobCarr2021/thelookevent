@@ -24,6 +24,10 @@ persist_with: ecommerce_etl_modified
 explore: order_items {
   label: "(1) Orders, Items and Users"
   view_name: order_items
+  access_filter: {
+    user_attribute: brand
+    field: products.brand
+  }
 
   join: order_facts {
     type: left_outer
@@ -106,6 +110,10 @@ explore: order_items {
 #########  Event Data Explores #########
 
 explore: events {
+  access_filter: {
+    user_attribute: brand
+    field: product_viewed.brand
+  }
   label: "(2) Web Event Data"
   # sql_always_where: ${product_viewed.brand} in ({{ _user_attributes['brand'] }}) ;;
 
