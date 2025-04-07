@@ -1,5 +1,5 @@
 # autgenerated file
-
+include: "../models/thelook.model"
 explore: +order_items {
   join: user_abc_test123 {
     sql_on: ${order_items.user_id} = ${user_abc_test123.user_id} ;;
