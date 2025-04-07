@@ -4,6 +4,7 @@ include: "/queries/queries*.view" # includes all queries refinements
 include: "/views/**/*.view" # include all the views
 include: "/gen_ai/**/*.view" # include all the views
 include: "/dashboards/*.dashboard.lookml" # include all the views
+include: "/refinements/*.view"
 
 ############ Model Configuration #############
 
