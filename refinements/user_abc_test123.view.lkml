@@ -1,7 +1,7 @@
 # autgenerated file
 include: "../models/thelook.model"
 access_grant: customer_upload_user_abc_test123 {
-  user_attribute: looker_user_id
+  user_attribute: id
   allowed_values: ["1280"]
 }
 explore: +order_items {
@@ -13,5 +13,5 @@ explore: +order_items {
 }
 view: user_abc_test123 {
   sql_table_name: user_abc_test123 ;;
-  dimension: user_id {primary_key: yes sql: ${TABLE.}.user_id ;;}
+  dimension: user_id {primary_key: yes sql: ${TABLE}.user_id ;;}
 }
