@@ -314,18 +314,6 @@ explore: inventory_snapshot {
   }
 }
 
-
-explore: kitten_order_items {
-  label: "Order Items (Kittens)"
-  hidden: yes
-  extends: [order_items]
-
-  join: users {
-    view_label: "Kittens"
-    from: kitten_users
-  }
-}
-
 ######### Cohort Analysis BQML #########
 explore: ecomm_training_info {
   label: "E-Comm Cohort Analysis Training"
