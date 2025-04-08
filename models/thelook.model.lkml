@@ -24,6 +24,7 @@ persist_with: ecommerce_etl_modified
 
 explore: order_items {
   label: "(1) Orders, Items and Users"
+  access_filter: {field: products.brand user_attribute: brand}
   view_name: order_items
 
   join: order_facts {
@@ -214,6 +215,7 @@ explore: sessions {
 #########  Advanced Extensions #########
 
 explore: affinity {
+  hidden: yes
   label: "(4) Affinity Analysis"
 
   always_filter: {
@@ -288,6 +290,7 @@ explore: journey_mapping {
 }
 
 explore: inventory_snapshot {
+  hidden: yes
   label: "(7) Historical Stock Snapshot Analysis"
   join: trailing_sales_snapshot {
     sql_on: ${inventory_snapshot.product_id}=${trailing_sales_snapshot.product_id}
