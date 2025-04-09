@@ -1,16 +1,16 @@
 # #training evaluation overview
-# - dashboard: training_evaluation_overview
+- dashboard: training_evaluation_overview
 #   title: Training Evaluation Overview
 #   layout: newspaper
 #   preferred_viewer: dashboards-next
 #   crossfilter_enabled: true
-#   elements:
-#   - title: Cluster Size by Iteration
-#     name: Cluster Size by Iteration
-#     model: thelook
-#     explore: ecomm_training_info
-#     type: looker_bar
-#     fields: [ecomm_training_info.iteration, cluster_info.centroid_id, cluster_info.cluster_size]
+  elements:
+  - title: Cluster Size by Iteration
+    name: Cluster Size by Iteration
+    model: thelook
+    explore: ecomm_training_info
+    type: looker_bar
+    fields: [ecomm_training_info.iteration, cluster_info.centroid_id, cluster_info.cluster_size]
 #     pivots: [cluster_info.centroid_id]
 #     sorts: [ecomm_training_info.iteration, cluster_info.centroid_id]
 #     limit: 500
