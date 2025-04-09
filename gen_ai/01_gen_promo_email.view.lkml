@@ -2,7 +2,7 @@
 # include: "thelookai.model.lkml"
 view: customer_profile {
   derived_table: {
-    datagroup_trigger: ecommerce_etl_modified
+    # datagroup_trigger: ecommerce_etl_modified # 4/9/25 KM don't persist because source explore has access_filters so this was throwing a warning.
     explore_source: order_items {
       column: id { field: users.id }
       column: email { field: users.email }

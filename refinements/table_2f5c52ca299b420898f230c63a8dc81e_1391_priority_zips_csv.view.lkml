@@ -6,21 +6,26 @@ access_grant: customer_upload_table_2f5c52ca299b420898f230c63a8dc81e_1391_priori
 }
 explore: +order_items {
   join: table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv {
-    sql_on: ${users.zip} = ${table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv.Zip} ;;
+    # sql_on: ${users.zip} = ${table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv.Zip} ;;
+    # sql_on: ${users.zip} = ${table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv._zip} ;;
+    sql_on: ${users.zip} = ${table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv.zip} ;;
     required_access_grants: [customer_upload_table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv]
     relationship: many_to_one
     type: left_outer
   }
 }
 view: table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv {
-  label: "priority_zips.csv"
+  label: "Kevin's priority_zips.csv"
   sql_table_name: `firstproject-352109.csv_upload.table_2f5c52ca299b420898f230c63a8dc81e_1391_priority_zips_csv` ;;
-  dimension: _zip {
+  dimension: zip {
     type: number
     sql: ${TABLE}.`Zip` ;;
   }
-  dimension: _priority_level {
+  # dimension: _priority_level {
+  dimension: priority_level {
+    label: "Zip Priority (kev added)"
     type: string
     sql: ${TABLE}.`Priority Level` ;;
   }
 }
+ #added comment
