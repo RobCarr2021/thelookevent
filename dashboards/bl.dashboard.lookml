@@ -1,10 +1,9 @@
----
 - dashboard: bl_overview
   title: BL Overview
   layout: newspaper
   preferred_viewer: dashboards-next
   description: ''
-  preferred_slug: p8ZJtWj5cC7d4ZaMG4XqCS
+  preferred_slug: T8YcHEpy9fY9IOGpNLDCKB
   elements:
   - title: "$ Value over Time"
     name: "$ Value over Time"
@@ -16,7 +15,6 @@
     filters:
       products.category: Blazers & Jackets,Sweaters,Pants,Shorts,Fashion Hoodies &
         Sweatshirts,Accessories
-      users.state: ''
       users.city: ''
       users.gender: ''
       distribution_centers.location: ''
@@ -120,21 +118,20 @@
       Traffic Source: users.traffic_source
       Created Date: order_items.created_date
       Country: users.country
+      State: users.state
     row: 4
     col: 0
     width: 12
     height: 7
-  - title: Transactions by City
-    name: Transactions by City
+  - title: Transactions by City (top 50)
+    name: Transactions by City (top 50)
     model: thelook
     explore: order_items
     type: looker_column
     fields: [users.city, order_items.count, order_items.status]
     pivots: [order_items.status]
-    filters:
-      users.city: New York,Chicago,San Francisco,Los Angeles
     sorts: [order_items.status, order_items.count desc 1]
-    limit: 500
+    limit: 50
     column_limit: 50
     x_axis_gridlines: false
     y_axis_gridlines: true
@@ -236,6 +233,7 @@
     hidden_pivots: {}
     listen:
       Created Date: order_items.created_date
+      State: users.state
     row: 0
     col: 12
     width: 12
@@ -310,6 +308,7 @@
     defaults_version: 1
     listen:
       Created Date: order_items.created_date
+      State: users.state
     row: 11
     col: 0
     width: 24
@@ -340,6 +339,7 @@
     defaults_version: 1
     listen:
       Created Date: order_items.created_date
+      State: users.state
     row: 0
     col: 0
     width: 12
@@ -384,3 +384,16 @@
     explore: order_items
     listens_to_filters: []
     field: users.country
+  - name: State
+    title: State
+    type: field_filter
+    default_value: ''
+    allow_multiple_values: true
+    required: false
+    ui_config:
+      type: advanced
+      display: popover
+    model: thelook
+    explore: order_items
+    listens_to_filters: []
+    field: users.state
