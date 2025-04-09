@@ -93,7 +93,7 @@
         "yAxis": [{
           "type": "linear",
           plotBands: [{
-            from: 75,
+            from: 150,
             to: 10000, // Adjust this as necessary for your data range
             color: '#87CEEB', // Grey color with some transparency
             label: {
