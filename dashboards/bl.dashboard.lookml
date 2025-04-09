@@ -51,8 +51,8 @@
     show_silhouette: false
     totals_color: "#808080"
     color_application:
-      collection_id: 1297ec12-86a5-4ae0-9dfc-82de70b3806a
-      palette_id: 93f8aeb4-3f4a-4cd7-8fee-88c3417516a1
+      collection_id: bl
+      palette_id: bl-categorical-0
       options:
         steps: 5
     y_axes: [{label: Sales, orientation: left, series: [{axisId: order_items.total_gross_margin,
@@ -65,7 +65,8 @@
     hide_legend: false
     colors: ["#64518A", "#8D7FB9", "#EA8A2F", "#F2B431", "#2DA5DE", "#57BEBE", "#7F7977",
       "#B2A898", "#494C52"]
-    series_colors: {}
+    series_colors:
+      order_items.total_gross_margin: "#5012d6"
     series_labels: {}
     x_axis_datetime_tick_count: 4
     advanced_vis_config: |-
@@ -80,7 +81,6 @@
           "type": "area"
         },
         "series": [{
-          "color": "#87CEEB",
           "dashStyle": "Dash",
           "id": "order_items.total_gross_margin",
           "name": "Order Items <b>Total Gross Margin</b>",
@@ -93,9 +93,9 @@
         "yAxis": [{
           "type": "linear",
           plotBands: [{
-            from: 200,
+            from: 75,
             to: 10000, // Adjust this as necessary for your data range
-            color: '#663399', // Grey color with some transparency
+            color: '#87CEEB', // Grey color with some transparency
             label: {
               text: 'Target',
               style: {
@@ -163,6 +163,11 @@
     show_totals_labels: false
     show_silhouette: false
     totals_color: "#808080"
+    color_application:
+      collection_id: bl
+      palette_id: bl-categorical-0
+      options:
+        steps: 5
     y_axes: [{label: Transactions, orientation: left, series: [{axisId: Cancelled
               - order_items.count, id: Cancelled - order_items.count, name: Cancelled},
           {axisId: Complete - order_items.count, id: Complete - order_items.count,
@@ -174,6 +179,7 @@
         tickDensityCustom: 5, type: linear}]
     x_axis_zoom: true
     y_axis_zoom: true
+    series_colors: {}
     advanced_vis_config: |-
       {
         "chart": {
@@ -187,7 +193,6 @@
         },
         "series": [{
             "borderRadius": 5,
-            "color": "#3EB0D5",
             "id": "Cancelled - order_items.count",
             "name": "Cancelled",
             "type": "column",
@@ -195,7 +200,6 @@
           },
           {
             "borderRadius": 5,
-            "color": "#B1399E",
             "id": "Complete - order_items.count",
             "name": "Complete",
             "type": "column",
@@ -203,7 +207,6 @@
           },
           {
             "borderRadius": 5,
-            "color": "#C2DD67",
             "id": "Processing - order_items.count",
             "name": "Processing",
             "type": "column",
@@ -211,7 +214,6 @@
           },
           {
             "borderRadius": 5,
-            "color": "#592EC2",
             "id": "Returned - order_items.count",
             "name": "Returned",
             "type": "column",
@@ -219,7 +221,6 @@
           },
           {
             "borderRadius": 5,
-            "color": "#4276BE",
             "id": "Shipped - order_items.count",
             "name": "Shipped",
             "type": "column",
