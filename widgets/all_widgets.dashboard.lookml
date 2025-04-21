@@ -6,7 +6,6 @@
   elements:
   - title: "$ Value over Time"
     name: "$ Value over Time"
-    model: thelook
     explore: order_items
     type: looker_area
     fields: [order_items.created_date, order_items.total_gross_margin]
@@ -130,7 +129,6 @@
   elements:
   - title: "Transactions by City (top 50)"
     name: "Transactions by City (top 50)"
-    model: thelook
     explore: order_items
     type: looker_column
     fields: [users.city, order_items.count, order_items.status]
@@ -252,7 +250,6 @@
   elements:
   - title: "$ by Category"
     name: "$ by Category"
-    model: thelook
     explore: order_items
     type: looker_column
     fields: [order_items.total_sale_price, products.category]
@@ -334,7 +331,6 @@
   elements:
   - title: "Comparison"
     name: "Comparison"
-    model: thelook
     explore: order_items
     type: single_value
     fields: [order_items.total_gross_margin, order_items.total_sale_price, order_items.count]
@@ -373,7 +369,6 @@
   elements:
   - title: "Number of First Purchasers"
     name: "Number of First Purchasers"
-    model: thelook
     explore: order_items
     type: single_value
     fields: [users.count]
@@ -427,7 +422,6 @@
   elements:
   - title: "Average Order Sale Price"
     name: "Average Order Sale Price"
-    model: thelook
     explore: order_items
     type: single_value
     fields: [order_items.average_sale_price]
@@ -518,7 +512,6 @@
   elements:
   - title: "Orders by Day and Category"
     name: "Orders by Day and Category"
-    model: thelook
     explore: order_items
     type: looker_area
     fields: [products.category, order_items.count, order_items.created_date]
@@ -607,7 +600,6 @@
   elements:
   - title: "Website Visit Volume vs Conversion Rate"
     name: "Website Visit Volume vs Conversion Rate"
-    model: thelook
     explore: events
     type: looker_column
     fields: [events.event_day_of_week, events.sessions_count, events.unique_visitors,
@@ -696,7 +688,6 @@
   elements:
   - title: "Percent of Cohort Still Active by Traffic Source"
     name: "Percent of Cohort Still Active by Traffic Source"
-    model: thelook
     explore: order_items
     type: looker_line
     fields: [order_items.months_since_signup, users.count, users.traffic_source]
@@ -793,7 +784,6 @@
   elements:
   - title: "Total Sales, Year over Year"
     name: "Total Sales, Year over Year"
-    model: thelook
     explore: order_items
     type: looker_line
     fields: [order_items.created_month_name, order_items.total_sale_price, order_items.created_year]
@@ -877,7 +867,6 @@
   elements:
   - title: "Total Orders"
     name: "Total Orders"
-    model: thelook
     explore: order_items
     type: single_value
     fields: [order_items.order_count]
@@ -905,7 +894,6 @@
   elements:
   - title: "Total Customers"
     name: "Total Customers"
-    model: thelook
     explore: order_items
     type: single_value
     fields: [users.count]
@@ -936,7 +924,6 @@
   elements:
   - title: "Average Order Value"
     name: "Average Order Value"
-    model: thelook
     explore: order_items
     type: single_value
     fields: [order_items.average_sale_price]
@@ -968,7 +955,6 @@
   elements:
   - title: "Brand Traffic by Source, OS"
     name: "Brand Traffic by Source, OS"
-    model: thelook
     explore: events
     type: looker_donut_multiples
     fields: [users.traffic_source, events.os, events.count]
@@ -1024,7 +1010,6 @@
   elements:
   - title: "Top Product Categories - Cart vs Conversion"
     name: "Top Product Categories - Cart vs Conversion"
-    model: thelook
     explore: events
     type: looker_column
     fields: [product_viewed.category, sessions.overall_conversion, sessions.cart_to_checkout_conversion,
@@ -1112,7 +1097,6 @@
   elements:
   - title: "Top Visitors and Transaction History"
     name: "Top Visitors and Transaction History"
-    model: thelook
     explore: events
     type: looker_grid
     fields: [users.name, users.email, users.state, users.traffic_source, sessions.count]
@@ -1161,7 +1145,6 @@
   elements:
   - title: "Sales and Sale Price Trend"
     name: "Sales and Sale Price Trend"
-    model: thelook
     explore: order_items
     type: looker_line
     fields: [order_items.created_date, order_items.total_sale_price, order_items.average_sale_price]
@@ -1229,7 +1212,6 @@
   elements:
   - title: "Top Purchasers of Brand"
     name: "Top Purchasers of Brand"
-    model: thelook
     explore: order_items
     type: looker_grid
     fields: [users.name, users.email, order_items.count, order_items.total_sale_price,
@@ -1269,7 +1251,6 @@
   elements:
   - title: "Website Sessions by Hour of Day and User Lifetime Order Tier"
     name: "Website Sessions by Hour of Day and User Lifetime Order Tier"
-    model: thelook
     explore: events
     type: looker_column
     fields: [user_order_facts.lifetime_orders_tier, sessions.count, events.event_hour_of_day]
@@ -1344,7 +1325,6 @@
   elements:
   - title: "Most Correlated Items"
     name: "Most Correlated Items"
-    model: thelook
     explore: affinity
     type: looker_grid
     fields: [product_a.item_name, product_b.item_name, affinity.avg_order_affinity,
@@ -1443,7 +1423,6 @@
   elements:
   - title: "Purchasers of This Brand Also Bought (Brand Affinity)"
     name: "Purchasers of This Brand Also Bought (Brand Affinity)"
-    model: thelook
     explore: affinity
     type: looker_grid
     fields: [product_a.brand, product_b.brand, affinity.avg_order_affinity, affinity.avg_user_affinity,
@@ -1527,7 +1506,6 @@
   elements:
   - title: "Brand Share of Wallet over Customer Lifetime"
     name: "Brand Share of Wallet over Customer Lifetime"
-    model: thelook
     explore: orders_with_share_of_wallet_application
     type: looker_line
     fields: [order_items.months_since_signup, order_items_share_of_wallet.brand_share_of_wallet_within_company,
@@ -1596,7 +1574,6 @@
   elements:
   - title: "Most Popular Categories"
     name: "Most Popular Categories"
-    model: thelook
     explore: order_items
     type: looker_column
     fields: [products.category, products.department, order_items.total_sale_price]
