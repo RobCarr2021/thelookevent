@@ -1,5 +1,5 @@
-- dashboard: value_by_category
-  title: $ by Category
+- dashboard: default
+  title: Default Dashboard
   layout: newspaper
   preferred_viewer: dashboards-next
   description: ''
