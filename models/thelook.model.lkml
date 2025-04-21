@@ -24,7 +24,7 @@ persist_with: ecommerce_etl_modified
 
 explore: order_items {
   label: "(1) Orders, Items and Users"
-  # access_filter: {field: products.brand user_attribute: brand}
+  access_filter: {field: products.brand user_attribute: brand}
   view_name: order_items
 
   join: order_facts {
@@ -78,7 +78,6 @@ explore: order_items {
   join: discounts {
     view_label: "Discounts"
     type: inner
-    relationship: one_to_many
     sql_on: ${products.id} = ${discounts.product_id} ;;
   }
 
@@ -312,6 +311,18 @@ explore: inventory_snapshot {
     type: left_outer
     sql_on: ${products.distribution_center_id}=${distribution_centers.id} ;;
     relationship: many_to_one
+  }
+}
+
+
+explore: kitten_order_items {
+  label: "Order Items (Kittens)"
+  hidden: yes
+  extends: [order_items]
+
+  join: users {
+    view_label: "Kittens"
+    from: kitten_users
   }
 }
 
