@@ -118,7 +118,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 7
 
 - dashboard: transactions_by_city
@@ -239,7 +239,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 11
 
 - dashboard: value_by_category
@@ -320,7 +320,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 10
 
 - dashboard: comparison
@@ -357,7 +357,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 4
 
 - dashboard: number_of_first_purchasers
@@ -410,7 +410,7 @@
       Country: users.country
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 4
 
 - dashboard: average_order_sale_price
@@ -500,7 +500,7 @@
       Country: users.country
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 4
 
 - dashboard: orders_by_day_and_category
@@ -588,7 +588,7 @@
       Country: users.country
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 6
 
 - dashboard: website_visit_volume_vs_conversion_rate
@@ -676,7 +676,7 @@
       Country: users.country
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 7
 
 - dashboard: percent_of_cohort_still_active
@@ -772,7 +772,7 @@
       Country: users.country
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 7
 
 - dashboard: total_sales_year_over_year
@@ -855,7 +855,7 @@
       Country: users.country
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 10
 
 - dashboard: total_orders
@@ -882,7 +882,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 3
 
 - dashboard: total_customers
@@ -912,7 +912,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 3
 
 - dashboard: average_order_value
@@ -943,7 +943,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 3
 
 - dashboard: brand_traffic_by_source
@@ -998,7 +998,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 11
 
 - dashboard: top_product_categories
@@ -1085,7 +1085,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 6
 
 - dashboard: top_visitors_and_transaction_history
@@ -1133,7 +1133,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 8
 
 - dashboard: sales_and_sale_price_trend
@@ -1200,7 +1200,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 7
 
 - dashboard: top_purchasers_of_brand
@@ -1239,7 +1239,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 8
 
 - dashboard: website_sessions_by_hour
@@ -1313,7 +1313,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 5
 
 - dashboard: most_correlated_items
@@ -1411,7 +1411,7 @@
       Brand Name: product_a.brand
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 8
 
 - dashboard: brand_affinity
@@ -1494,7 +1494,7 @@
       Brand Name: product_a.brand
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 8
 
 - dashboard: brand_share_of_wallet
@@ -1562,7 +1562,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 6
 
 - dashboard: most_popular_categories
@@ -1629,5 +1629,5 @@
     listen: {}
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 10
