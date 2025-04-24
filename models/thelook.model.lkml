@@ -24,7 +24,7 @@ persist_with: ecommerce_etl_modified
 
 explore: order_items {
   label: "(1) Orders, Items and Users"
-  access_filter: {field: products.brand user_attribute: brand}
+  # access_filter: {field: products.brand user_attribute: brand}
   view_name: order_items
 
   join: order_facts {
