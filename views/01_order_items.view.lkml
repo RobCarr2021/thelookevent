@@ -230,6 +230,7 @@ view: order_items {
 ########## Logistics ##########
 
   dimension: status {
+    required_access_grants: [can_see_pii]
     label: "Status"
     description: "Current status of the order item (Processing, Shipped, etc.)"
     sql: ${TABLE}.status ;;

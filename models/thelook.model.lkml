@@ -21,8 +21,24 @@ datagroup: ecommerce_etl_modified {
 persist_with: ecommerce_etl_modified
 ############ Base Explores #############
 
+access_grant: can_see_pii {
+  user_attribute: can_see_sensitive_data
+  allowed_values: ["YES"]
+}
 
 explore: order_items {
+  # aggregate_table: rollup__created_month {
+  #   query: {
+  #     dimensions: [created_month]
+  #     measures: [average_gross_margin, count]
+  #     filters: [order_items.created_month: "6 months"]
+  #     timezone: "America/Los_Angeles"
+  #   }
+
+  #   materialization: {
+  #     datagroup_trigger: ecommerce_etl_modified
+  #   }
+  # }
   label: "(1) Orders, Items and Users"
   # access_filter: {field: products.brand user_attribute: brand}
   view_name: order_items
