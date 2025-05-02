@@ -76,7 +76,7 @@
       State: users.state
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 10
   - title: "Most Popular Categories"
     name: "Most Popular Categories"
@@ -135,5 +135,5 @@
     listen: {}
     row: 0
     col: 0
-    width: 12
+    width: 24
     height: 10
