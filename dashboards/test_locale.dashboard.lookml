@@ -62,6 +62,7 @@
       Date: order_items.created_date
       Location: distribution_centers.location
       Country: users.country
+      Test Translate: order_items.test_translate
     row: 2
     col: 0
     width: 4
@@ -149,6 +150,7 @@
       Date: order_items.created_date
       Location: distribution_centers.location
       Country: users.country
+      Test Translate: order_items.test_translate
     row: 2
     col: 4
     width: 4
@@ -231,6 +233,7 @@
       Date: order_items.created_date
       Location: distribution_centers.location
       Country: users.country
+      Test Translate: order_items.test_translate
     row: 6
     col: 0
     width: 16
@@ -306,6 +309,7 @@
       User Gender: users.gender
       Location: distribution_centers.location
       Country: users.country
+      Test Translate: order_items.test_translate
     row: 2
     col: 16
     width: 8
@@ -364,6 +368,7 @@
       Date: order_items.created_date
       Location: distribution_centers.location
       Country: users.country
+      Test Translate: order_items.test_translate
     row: 2
     col: 8
     width: 4
@@ -462,6 +467,7 @@
       User Gender: users.gender
       Location: distribution_centers.location
       Country: users.country
+      Test Translate: order_items.test_translate
     row: 2
     col: 12
     width: 4
@@ -491,7 +497,7 @@
     row: 42
     col: 0
     width: 24
-    height: 2
+    height: 12
   filters:
   - name: State
     title: State
@@ -548,7 +554,7 @@
   - name: Date
     title: Date
     type: date_filter
-    default_value: 90 days
+    default_value: "{{ _localization['before_now'] }}"
     allow_multiple_values: true
     required: false
     ui_config:
