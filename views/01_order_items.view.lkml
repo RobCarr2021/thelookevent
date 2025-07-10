@@ -13,7 +13,7 @@ view: order_items {
   }
 
   filter: test_translate {
-    default_value: "before now"
+    default_value: "before 0 minutes ago"
     sql: ${created_date} ;;
     type: date
   }
