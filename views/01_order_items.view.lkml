@@ -13,7 +13,7 @@ view: order_items {
   }
 
   filter: test_translate {
-    default_value: "before now"
+    default_value: "{{ _localization['before_now'] }}"
     sql: ${created_date} ;;
     type: date
   }
