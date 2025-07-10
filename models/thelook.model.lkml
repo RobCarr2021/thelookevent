@@ -43,6 +43,11 @@ explore: order_items {
   # access_filter: {field: products.brand user_attribute: brand}
   view_name: order_items
 
+  join: dt_test_2 {
+    sql_on: 1=1 ;;
+    type: full_outer
+  }
+
   join: order_facts {
     type: left_outer
     view_label: "Orders"

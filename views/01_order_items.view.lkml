@@ -12,6 +12,11 @@ view: order_items {
     value_format: "00000"
   }
 
+  measure: test {
+    sql: ${count}/${dt_test_2.sum_count} ;;
+    type: number
+  }
+
   dimension: inventory_item_id {
     label: "Inventory Item ID"
     description: "Identifier for the associated inventory item (hidden)"
