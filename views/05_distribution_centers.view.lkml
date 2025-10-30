@@ -10,7 +10,7 @@ view: distribution_centers {
   dimension: latitude {
     label: "Latitude"
     sql: ${TABLE}.latitude ;;
-    hidden: yes
+    hidden: no
   }
 
   dimension: longitude {
