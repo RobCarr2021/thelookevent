@@ -12,6 +12,28 @@ view: order_items {
     value_format: "00000"
   }
 
+  filter: test_translate {
+    default_value: "before 0 minutes ago"
+    sql: ${created_date} ;;
+    type: date
+  }
+
+  dimension: test_text {
+    html: <span class='fa fa-tachometer'>
+  {% if _user_attributes['locale'] == 'fr_Fr' %}
+    Top French Metrics
+  {% else %}
+    Top Line Metrics
+  {% endif %}
+</span> ;;
+sql: 1 ;;
+  }
+
+  measure: test {
+    sql: ${count}/${dt_test_2.sum_count} ;;
+    type: number
+  }
+
   dimension: inventory_item_id {
     label: "Inventory Item ID"
     description: "Identifier for the associated inventory item (hidden)"
