@@ -1,5 +1,5 @@
 view: products {
-  sql_table_name: looker-private-demo.ecomm.products ;;
+  sql_table_name: `firstproject-352109.gemini_demo.products` ;;
   view_label: "Products"
   ### DIMENSIONS ###
 
@@ -24,7 +24,7 @@ view: products {
 
   dimension: brand {
     label: "Brand"
-    sql: TRIM(${TABLE}.brand) ;;
+    sql: CASE WHEN TRIM(${TABLE}.brand) like '%Every%' then 'Every Yay' when TRIM(${TABLE}.brand) like '%Whole%' then 'Wholehearted' else TRIM(${TABLE}.brand) end;;
     drill_fields: [item_name]
     link: {
       label: "Website"

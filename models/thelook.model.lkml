@@ -27,6 +27,7 @@ access_grant: can_see_pii {
 }
 
 explore: order_items {
+  sql_always_where: ${products.brand} IS NOT NULL ;;
   # aggregate_table: rollup__created_month {
   #   query: {
   #     dimensions: [created_month]
